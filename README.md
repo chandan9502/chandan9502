@@ -2,7 +2,7 @@
 
 AI/ML engineer and MSc Computing Science student at the University of Glasgow. Before that I worked at Unisys (AI intern, then Associate Software Engineer, 2024–2026) on enterprise AI: retrieval-augmented generation (RAG), document extraction, and AI knowledge assistants on Azure OpenAI and AWS Bedrock.
 
-Now I build small public tools on UK open data. Each one refreshes itself, is tested, and checks its own numbers against the official published figures.
+Now I build small open-source tools, some on UK open data and some for AI developers. All of them have automated tests, and WaitLens and SchoolRadius are also checked against official published figures.
 
 | Project | What it does | Built with |
 |---|---|---|
