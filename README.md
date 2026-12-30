@@ -14,4 +14,4 @@ Now I build small open-source tools, some on UK open data and some for AI develo
 
 **Interested in:** applied AI and LLM engineering, data engineering, and AI that people outside tech can actually use.
 
-📍 Glasgow, UK · [LinkedIn](https://www.linkedin.com/in/chandangowda952)
+📍 Glasgow, UK · [Website](https://chandan9502.github.io) · [LinkedIn](https://www.linkedin.com/in/chandangowda952)
